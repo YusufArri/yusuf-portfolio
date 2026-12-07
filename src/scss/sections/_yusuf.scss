@@ -444,7 +444,7 @@
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: stretch;
     gap: 1.25rem;
 }
@@ -497,6 +497,26 @@
     opacity: 1;
 }
 
+.project-screenshot {
+    position: absolute;
+    right: 1.15rem;
+    bottom: 1.05rem;
+    z-index: 1;
+    width: 52%;
+    height: 57%;
+    object-fit: cover;
+    object-position: top center;
+    border: 3px solid #fff;
+    border-radius: 0.3rem;
+    box-shadow: 0 8px 24px rgb(16 27 51 / 22%);
+}
+
+.project-art-shopflix .project-screenshot {
+    object-fit: contain;
+    height: auto;
+    background: #10131a;
+}
+
 .project-art-shopflix {
     background: #e8edf9;
 }
@@ -507,6 +527,10 @@
 
 .project-art-pinned {
     background: #f3f0e7;
+}
+
+.project-art-doclens {
+    background: #e4f2ec;
 }
 
 .project-art-note {
@@ -525,7 +549,7 @@
 .project-art-title {
     position: relative;
     z-index: 1;
-    max-width: 10ch;
+    max-width: 45%;
     margin-top: 0.9rem;
     color: var(--ink);
     font-size: clamp(2.15rem, 3vw, 3rem);
@@ -772,9 +796,6 @@
         grid-template-columns: 1fr 1fr;
     }
 
-    .project-card:last-child {
-        grid-column: span 2;
-    }
 }
 
 @media (max-width: 767.98px) {
@@ -818,10 +839,6 @@
 
     .project-grid {
         grid-template-columns: 1fr;
-    }
-
-    .project-card:last-child {
-        grid-column: auto;
     }
 
     .project-art {

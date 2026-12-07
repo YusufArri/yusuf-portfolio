@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" role="img" aria-labelledby="title">
+  <title id="title">Illustrative document workspace</title>
+  <rect width="620" height="380" fill="#e4f2ec"/>
+  <circle cx="465" cy="170" r="152" fill="#c6e9db"/>
+  <rect x="295" y="52" width="202" height="266" rx="14" fill="#fff" stroke="#bfd8ce" stroke-width="3" transform="rotate(-8 396 185)"/>
+  <rect x="370" y="82" width="182" height="238" rx="14" fill="#152538" transform="rotate(8 461 201)"/>
+  <rect x="404" y="124" width="112" height="11" rx="5" fill="#a5dfc9" transform="rotate(8 460 130)"/>
+  <rect x="404" y="154" width="90" height="8" rx="4" fill="#76968e" transform="rotate(8 449 158)"/>
+  <rect x="404" y="177" width="106" height="8" rx="4" fill="#76968e" transform="rotate(8 457 181)"/>
+  <circle cx="466" cy="245" r="33" fill="#a5dfc9"/>
+  <path d="M451 245h30M466 230v30" stroke="#152538" stroke-width="6" stroke-linecap="round"/>
+</svg>

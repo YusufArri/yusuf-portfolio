@@ -109,12 +109,13 @@ html(lang='en')
                 .container
                     .section-heading.work-heading.reveal
                         h2#work-title A few things I’ve built.
-                        p.lead-copy Three different projects, each with its own purpose and stage of development.
+                        p.lead-copy A selection of projects, each with its own purpose and stage of development.
                     .project-grid
                         article.project-card.reveal
                             .project-art.project-art-shopflix
                                 span.project-art-note Storefront prototype
-                                img.project-visual(src='assets/img/project-shopflix.svg', alt='Illustrative fashion storefront artwork')
+                                img.project-visual(src='assets/img/project-shopflix.svg', alt='', aria-hidden='true')
+                                img.project-screenshot(src='assets/img/shopflix-screenshot.jpg', alt='Screenshot of the ShopFlix storefront navigation', loading='lazy')
                                 strong.project-art-title ShopFlix
                             .project-copy
                                 p.project-category Fashion & lifestyle storefront
@@ -122,30 +123,47 @@ html(lang='en')
                                 p A fashion and lifestyle storefront prototype made with HTML, CSS, and vanilla JavaScript.
                                 p.project-caveat Prototype only: checkout, accounts, newsletter delivery, and inventory are not connected. The source template’s license is unspecified.
                                 .project-links
-                                    a.text-link(href='https://github.com/YusufArri/ShopFlix', target='_blank', rel='noopener noreferrer') View repository
+                                    a.text-link(href='https://shopflixstorefrontredesignprototype.netlify.app/', target='_blank', rel='noopener noreferrer') View website
                                         span(aria-hidden='true') ↗
                                     span.project-stack HTML · CSS · JavaScript
                         article.project-card.reveal
                             .project-art.project-art-circle
                                 span.project-art-note Community website
-                                img.project-visual(src='assets/img/project-community.svg', alt='Illustrative community service artwork')
+                                img.project-visual(src='assets/img/project-community.svg', alt='', aria-hidden='true')
+                                img.project-screenshot(src='assets/img/circle-screenshot.jpg', alt='Screenshot of the Circle of Friends website', loading='lazy')
                                 strong.project-art-title Circle of Friends
                             .project-copy
                                 p.project-category Community organization
                                 h3 Circle of Friends Upliftment Centre
                                 p A website for the Circle of Friends Upliftment Centre.
                                 .project-links
-                                    a.text-link(href='https://github.com/circleoffriendsuc-droid/circle-of-friends-website', target='_blank', rel='noopener noreferrer') View repository
+                                    a.text-link(href='https://circleoffriendsupliftmentcentre.netlify.app/', target='_blank', rel='noopener noreferrer') View website
                                         span(aria-hidden='true') ↗
                         article.project-card.reveal
                             .project-art.project-art-pinned
                                 span.project-art-note Portfolio demo
-                                img.project-visual(src='assets/img/project-pinned.svg', alt='Illustrative pinboard dashboard artwork')
+                                img.project-visual(src='assets/img/project-pinned.svg', alt='', aria-hidden='true')
+                                img.project-screenshot(src='assets/img/pinned-screenshot.jpg', alt='Screenshot of the Pinned booking demo', loading='lazy')
                                 strong.project-art-title Pinned!
                             .project-copy
                                 p.project-category Full-stack application demo
                                 h3 Pinned!
                                 p A portfolio demo with a React/Vite frontend and a Python/FastAPI backend. It is a demo, not a production service.
+                                .project-links
+                                    a.text-link(href='https://pinned-platform-demo.netlify.app/', target='_blank', rel='noopener noreferrer') View demo
+                                        span(aria-hidden='true') ↗
+                                    span.project-stack React · Vite · FastAPI
+                        article.project-card.reveal
+                            .project-art.project-art-doclens
+                                span.project-art-note Local development preview
+                                img.project-visual(src='assets/img/project-doclens.svg', alt='', aria-hidden='true')
+                                img.project-screenshot(src='assets/img/doclens-screenshot.jpg', alt='Screenshot of the DocLens local preview', loading='lazy')
+                                strong.project-art-title DocLens
+                            .project-copy
+                                p.project-category Document and media tools
+                                h3 DocLens
+                                p A local development preview for working with documents and media, built with React/Vite and Python/FastAPI.
+                                p.project-caveat In development; not publicly available.
                                 .project-links
                                     span.project-stack React · Vite · FastAPI
 
