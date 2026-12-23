@@ -106,6 +106,8 @@ components:
 
 # Design System: Yusuf A. Portfolio
 
+> **Current design:** The portfolio uses `src/scss/sections/_yusuf-redesign.scss`: light blue and white surfaces, dark readable text, cobalt actions, larger project screenshots, two-column project and pricing layouts, a process section, and expandable FAQs. Scroll reveals are subtle and reduced motion is supported. The earlier baseline described below is historical.
+
 ## Overview
 
 **Creative North Star: "The Welcoming Executive Portfolio"**

@@ -1,3 +1,17 @@
+mixin icon-whatsapp
+    svg(viewBox='0 0 24 24', aria-hidden='true')
+        path(fill='currentColor', d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.2-.3.2-.5.5-.9.1-.1.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.3-.6-.3h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7a9.3 9.3 0 0 0 4 3.5c1.4.6 2 .7 2.8.6.5-.1 1.4-.6 1.6-1.1.2-.5.2-.9.1-1-.1-.1-.2-.1-.4-.2z')
+
+mixin icon-email
+    svg(viewBox='0 0 24 24', aria-hidden='true')
+        path(fill='currentColor', d='M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7 7.3-5H4.7L12 12zm0 2.4L4 8.9V17h16V8.9l-8 5.5z')
+
+mixin icon-instagram
+    svg(viewBox='0 0 24 24', aria-hidden='true')
+        rect(x='3', y='3', width='18', height='18', rx='5', fill='none', stroke='currentColor', stroke-width='2')
+        circle(cx='12', cy='12', r='4', fill='none', stroke='currentColor', stroke-width='2')
+        circle(cx='17.5', cy='6.5', r='1.2', fill='currentColor')
+
 doctype html
 html(lang='en')
     head
@@ -11,17 +25,24 @@ html(lang='en')
         link(href='css/styles.css', rel='stylesheet')
 
     body#page-top
-        // THESIS: A professional freelancer portfolio should feel credible and composed—not loud or template-like.
-        // OWN-WORLD: Deep navy, warm paper, and precise electric blue create a restrained corporate visual system with fine borders and measured depth.
-        // STORY: Clients quickly understand Yusuf's services, inspect honest project records, and move to a clear Freelancer-profile conversation.
-        // FIRST VIEWPORT: A deep-navy hero presents the offer at left and a structured capability panel at right, with two direct actions.
-        // FORM: Executive editorial portfolio; restrained single-page persuasion with staged reveal, subtle lift, and focused borders.
+        // THESIS: A friendly, practical portfolio that helps businesses choose their next step.
+        // OWN-WORLD: Light surfaces, deep ink, cobalt accents and real project imagery.
+        // STORY: See the offer, the work, the terms and a direct way to get in touch.
+        // FIRST VIEWPORT: A readable business-focused offer beside a project preview.
+        // FORM: A scroll-led portfolio with clear sections, restrained movement and expandable answers.
 
-        nav#mainNav.navbar.navbar-expand-lg.fixed-top.site-nav(aria-label='Main navigation')
+        nav#mainNav.navbar.navbar-expand-xl.fixed-top.site-nav(aria-label='Main navigation')
             .container
                 a.navbar-brand.brand(href='#page-top', aria-label='Yusuf A., home')
-                    span.brand-mark(aria-hidden='true') Y.
+                    img.brand-mark(src='assets/img/yusuf-portrait.png', alt='', width='48', height='48')
                     span.brand-name Yusuf A.
+                .header-contact(role='group', aria-label='Quick contact')
+                    a.social-link.social-whatsapp(href='https://wa.me/27611158539', target='_blank', rel='noopener noreferrer', aria-label='WhatsApp')
+                        +icon-whatsapp
+                    a.social-link.social-email(href='mailto:arrisony7570@gmail.com', aria-label='Email')
+                        +icon-email
+                    a.social-link.social-instagram(href='https://www.instagram.com/yusufarri_/', target='_blank', rel='noopener noreferrer', aria-label='Instagram')
+                        +icon-instagram
                 button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarResponsive', aria-controls='navbarResponsive', aria-expanded='false', aria-label='Open navigation')
                     span.navbar-toggler-label Menu
                     span.navbar-toggler-icon-custom(aria-hidden='true')
@@ -32,52 +53,40 @@ html(lang='en')
                         li.nav-item
                             a.nav-link(href='#work') Work
                         li.nav-item
+                            a.nav-link(href='#plans') Pricing
+                        li.nav-item
+                            a.nav-link(href='#faq') FAQ
+                        li.nav-item
                             a.nav-link(href='#about') About
                         li.nav-item.nav-contact
-                            a.nav-link.nav-hire(href='https://www.freelancer.com/u/YusufA186', target='_blank', rel='noopener noreferrer') Hire me
+                            a.nav-link.nav-hire(href='#contact') Let’s talk
 
         main
             header#home.hero
                 .container.hero-layout
                     .hero-copy.reveal
-                        h1.hero-title
-                            | Websites, stores and
-                            br
-                            span.hero-highlight.booking booking tools
-                            | —built for
-                            span.hero-title-last your business.
+                        p.hero-eyebrow Yusuf A. / Full-Stack Web Developer
+                        h1.hero-title Websites that help your business <span>move forward.</span>
                         p.hero-description
-                            | Practical, thoughtful web development for the way your business works—from a clear first website to a custom web app.
-                        .hero-proof(aria-label='Core development skills')
-                            span HTML &amp; CSS
-                            span JavaScript
-                            span React
-                            span Python / FastAPI
+                            | From a welcoming business website to a storefront or booking experience, I build practical digital spaces around what you need.
                         .hero-actions
-                            a.button.button-dark(href='https://www.freelancer.com/u/YusufA186', target='_blank', rel='noopener noreferrer')
-                                | Start a project
+                            a.button.button-primary(href='#contact')
+                                | Let’s discuss your project
                                 span.button-arrow(aria-hidden='true') ↗
                             a.button.button-outline(href='#work') See selected work
-                    figure.hero-signs.reveal(aria-label='Business web development capabilities')
-                        img.hero-visual(src='assets/img/hero-workspace.svg', alt='Illustration of a website, an online storefront and a booking dashboard')
-                        .sign-card.sign-card-main
-                            span.sign-card-label 01 / Web presence
-                            strong.sign-card-title Business websites
-                            span.sign-card-note Clear, credible, and easy to use
-                        .sign-card.sign-card-shop
-                            span.sign-card-label 02 / Commerce
-                            strong.sign-card-title Online stores
-                            span.sign-card-note Built around your products and offer
-                        .sign-card.sign-card-booking
-                            span.sign-card-label 03 / Operations
-                            strong.sign-card-title Booking tools
-                            span.sign-card-note A clearer path from inquiry to appointment
+                        p.hero-skills HTML &amp; CSS · JavaScript · React · Python / FastAPI
+                    figure.hero-feature.reveal
+                        img(src='assets/img/circle-screenshot.jpg', alt='Screenshot of the Circle of Friends Upliftment Centre website')
+                        figcaption
+                            span Featured work
+                            strong Circle of Friends Upliftment Centre
+                            a(href='#work') Explore the projects ↓
 
             section#services.section.services-section(aria-labelledby='services-title')
                 .container
                     .section-heading.services-heading.reveal
-                        h2#services-title A website should do more than look good.
-                        p.lead-copy Tell me what your business needs to do online. We can build from there.
+                        h2#services-title Your business has a story. Let’s make it work online.
+                        p.lead-copy Whether you’re starting fresh or improving what you have, we can find the right fit together.
                     .service-list
                         article.service-row.reveal
                             span.service-tag.service-tag-blue Business websites
@@ -114,9 +123,7 @@ html(lang='en')
                         article.project-card.reveal
                             .project-art.project-art-shopflix
                                 span.project-art-note Storefront prototype
-                                img.project-visual(src='assets/img/project-shopflix.svg', alt='', aria-hidden='true')
                                 img.project-screenshot(src='assets/img/shopflix-screenshot.jpg', alt='Screenshot of the ShopFlix storefront navigation', loading='lazy')
-                                strong.project-art-title ShopFlix
                             .project-copy
                                 p.project-category Fashion & lifestyle storefront
                                 h3 ShopFlix
@@ -129,9 +136,7 @@ html(lang='en')
                         article.project-card.reveal
                             .project-art.project-art-circle
                                 span.project-art-note Community website
-                                img.project-visual(src='assets/img/project-community.svg', alt='', aria-hidden='true')
                                 img.project-screenshot(src='assets/img/circle-screenshot.jpg', alt='Screenshot of the Circle of Friends website', loading='lazy')
-                                strong.project-art-title Circle of Friends
                             .project-copy
                                 p.project-category Community organization
                                 h3 Circle of Friends Upliftment Centre
@@ -142,9 +147,7 @@ html(lang='en')
                         article.project-card.reveal
                             .project-art.project-art-pinned
                                 span.project-art-note Portfolio demo
-                                img.project-visual(src='assets/img/project-pinned.svg', alt='', aria-hidden='true')
                                 img.project-screenshot(src='assets/img/pinned-screenshot.jpg', alt='Screenshot of the Pinned booking demo', loading='lazy')
-                                strong.project-art-title Pinned!
                             .project-copy
                                 p.project-category Full-stack application demo
                                 h3 Pinned!
@@ -156,9 +159,7 @@ html(lang='en')
                         article.project-card.reveal
                             .project-art.project-art-doclens
                                 span.project-art-note Local development preview
-                                img.project-visual(src='assets/img/project-doclens.svg', alt='', aria-hidden='true')
                                 img.project-screenshot(src='assets/img/doclens-screenshot.jpg', alt='Screenshot of the DocLens local preview', loading='lazy')
-                                strong.project-art-title DocLens
                             .project-copy
                                 p.project-category Document and media tools
                                 h3 DocLens
@@ -167,13 +168,94 @@ html(lang='en')
                                 .project-links
                                     span.project-stack React · Vite · FastAPI
 
+            section#plans.section.plans-section(aria-labelledby='plans-title')
+                .container
+                    .section-heading.reveal
+                        h2#plans-title A clear starting point.
+                        p.lead-copy Every business is different. We’ll discuss your requirements before agreeing on the work.
+                    .plans-grid
+                        article.plan-card.reveal
+                            p.plan-label Website creation
+                            h3 A home for your business
+                            p.plan-price R1,800 <span>once-off</span>
+                            p A website package covering up to five pages, with easy editing for information that changes regularly.
+                            ul.plan-list
+                                li Additional pages: R200 each
+                                li You own your website
+                                li 30% upfront, 70% on completion
+                                li 10 days of free revisions after launch
+                                li Website promotion and one separate promotional post, with your permission
+                            a.button.button-primary(href='#contact') Discuss your website ↗
+                        article.plan-card.plan-care.reveal
+                            p.plan-label Optional monthly service
+                            h3 Ongoing support
+                            p.plan-price R350 <span>per month</span>
+                            p For website updates, error fixes and maintenance when you would like ongoing help.
+                            ul.plan-list
+                                li Two redesign opportunities per year while the service is active
+                                li Each opportunity is valid for six months and renews after that period
+                                li Each redesign covers up to five pages; additional pages cost R200 each
+                            p.plan-note Domain and hosting costs are paid by the client and are separate from the service fee.
+                            a.text-link(href='#contact') Ask about ongoing support ↗
+
+            section#process.section.process-section(aria-labelledby='process-title')
+                .container
+                    .section-heading.reveal
+                        h2#process-title From your idea to a website you own.
+                        p.lead-copy A collaborative process, with room for questions along the way.
+                    ol.process-list
+                        li.reveal
+                            h3 Tell me what you need
+                            p Share your business, goals and the pages or features you have in mind. We’ll discuss the scope and costs.
+                        li.reveal
+                            h3 Build and review together
+                            p After the 30% upfront payment, I’ll build the agreed website and involve you as the work takes shape.
+                        li.reveal
+                            h3 Launch and make it yours
+                            p The remaining 70% is due on completion. Your 10-day revision period begins once the completed site is live.
+
+            section#faq.section.faq-section(aria-labelledby='faq-title')
+                .container.faq-layout
+                    .faq-intro.reveal
+                        h2#faq-title Good questions, clear answers.
+                        p Every project is different. If you need more detail, let’s talk about your situation.
+                        a.text-link(href='#contact') Ask me a question ↗
+                    .faq-list
+                        details.reveal
+                            summary What does the website package include?
+                            p The R1,800 website creation package covers up to five pages. Additional pages are R200 each. We’ll discuss your specific requirements and any extra work before proceeding.
+                        details.reveal
+                            summary Will I own my website and be able to update it?
+                            p Yes. You own your website. Easy editing is included for frequently changing information such as text, images, menus, opening hours, services and contact details, suited to your business.
+                        details.reveal
+                            summary What happens during the 10-day revision period?
+                            p After the completed site goes live, you have 10 days to request minor corrections or changes to agreed content and layouts. Additional pages, major new features or integrations, third-party costs and complete redesigns are not included and can be quoted separately.
+                        details.reveal
+                            summary What does the optional monthly service cover?
+                            p For R350 per month, the optional service covers site updates, error fixes and maintenance. Domain and hosting costs are paid separately by you.
+                        details.reveal
+                            summary How do the free redesigns work?
+                            p While the monthly service is active, you can pitch a complete redesign twice a year. Each opportunity is valid for six months and renews after that period, even if used earlier. Each redesign covers up to five pages; extra pages cost R200 each.
+                        details.reveal
+                            summary What about promotion?
+                            p With your permission, I can feature the website and its creation on my social channels and tag your business. A separate promotional post is included; you can pitch the kind of content you’d like and use it on your own page where appropriate. Additional promotion is discussed separately.
+                        details.reveal
+                            summary How long will my website take?
+                            p Timing depends on the scope, features and content needed. We’ll discuss a realistic schedule when we agree on the project.
+                        details.reveal
+                            summary Can you help with bookings, a store or an existing site?
+                            p Yes. I work on business websites, storefronts, booking experiences, API-connected projects and improvements to existing sites. Features and integrations are discussed and scoped for each project.
+
             section#about.section.about-section(aria-labelledby='about-title')
                 .container.about-layout
-                    h2#about-title Thoughtful code. A good fit for your business.
+                    .about-intro
+                        h2#about-title Hello, I’m Yusuf. Let’s bring your idea to life.
+                        img.about-portrait(src='assets/img/yusuf-portrait.png', alt='Portrait of Yusuf', loading='lazy', width='640', height='768')
                     .about-copy.reveal
-                        p I’m Yusuf, a full-stack web developer. I build websites and web applications that help businesses present their services, products, or ideas online.
-                        p My work includes HTML, CSS, JavaScript, React/Vite, and Python/FastAPI. I also work with GitHub and Netlify.
-                        p Each project has different needs. If you have an existing site or a new idea, share what you’re trying to make possible.
+                        p I’m a web developer based in Cape Town, South Africa, and I love helping people bring their ideas online.
+                        p My journey began when a non-profit rehabilitation centre approached me to create its first official website. I built it as a charitable project, and as I learned and worked on the site, I discovered a passion for web development and helping others establish a digital presence.
+                        p Seeing clients happy with their websites motivates me. I’m committed to giving each project my all, listening to your ideas and working towards a result you’re proud to share.
+                        p Have a question or concern? You’re always welcome to get in touch. Let’s have a conversation about your goals and how we can make them a reality together.
                         .skills-list(aria-label='Development skills')
                             span HTML
                             span CSS
@@ -185,17 +267,37 @@ html(lang='en')
             section#contact.section.contact-section(aria-labelledby='contact-title')
                 .container.contact-layout
                     div
-                        h2#contact-title Have a project in mind?
-                        p Tell me what you need your website or web app to do. We can start with a conversation.
-                    a.button.button-yellow(href='https://www.freelancer.com/u/YusufA186', target='_blank', rel='noopener noreferrer')
-                        | Start a conversation
-                        span.button-arrow(aria-hidden='true') ↗
+                        h2#contact-title Let’s make something useful.
+                        p Tell me a little about your business and what you want your website to do. We can start there.
+                        .contact-actions
+                            a.button.button-primary(href='https://wa.me/27611158539', target='_blank', rel='noopener noreferrer') Chat on WhatsApp ↗
+                            a.button.button-outline(href='https://www.freelancer.com/u/YusufA186', target='_blank', rel='noopener noreferrer') Freelancer profile ↗
+                    .contact-details
+                        a(href='mailto:arrisony7570@gmail.com') arrisony7570@gmail.com
+                        a(href='tel:+27611158539') +27 61 115 8539
+                        p Find me online
+                        .social-links(aria-label='Contact and social media')
+                            a.social-link.social-whatsapp(href='https://wa.me/27611158539', target='_blank', rel='noopener noreferrer', aria-label='WhatsApp')
+                                +icon-whatsapp
+                            a.social-link.social-email(href='mailto:arrisony7570@gmail.com', aria-label='Email')
+                                +icon-email
+                            a.social-link.social-instagram(href='https://www.instagram.com/yusufarri_/', target='_blank', rel='noopener noreferrer', aria-label='Instagram')
+                                +icon-instagram
+                            a.social-link.social-facebook(href='https://www.facebook.com/share/1AKWn96S6H/', target='_blank', rel='noopener noreferrer', aria-label='Facebook')
+                                svg(viewBox='0 0 24 24', aria-hidden='true')
+                                    path(fill='currentColor', d='M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V10H7.7v3h2.7v8z')
+                            a.social-link.social-tiktok(href='https://www.tiktok.com/@yusufarri_', target='_blank', rel='noopener noreferrer', aria-label='TikTok')
+                                svg(viewBox='0 0 24 24', aria-hidden='true')
+                                    path(fill='currentColor', d='M14 3h3c.2 2 1.4 3.2 3.4 3.5v3a7 7 0 0 1-3.4-1v6.2a5.3 5.3 0 1 1-4.6-5.3v3.1a2.3 2.3 0 1 0 1.6 2.2z')
+                            a.social-link.social-x(href='https://x.com/ArrisonYus46850', target='_blank', rel='noopener noreferrer', aria-label='X')
+                                svg(viewBox='0 0 24 24', aria-hidden='true')
+                                    path(fill='currentColor', d='M4 3h4.8l4.3 5.8L18 3h2l-6 7.3L20.5 21h-4.8l-4.8-6.5L5.5 21h-2l6.5-8L4 3zm3.8 1.7H7.2l9.4 14.6h.7z')
 
         footer.site-footer
             .container.footer-layout
                 a.footer-brand(href='#page-top') Yusuf A.
                 p Full-Stack Web Developer
-                a.footer-link(href='https://www.freelancer.com/u/YusufA186', target='_blank', rel='noopener noreferrer') Freelancer profile
+                a.footer-link(href='#page-top') Back to top ↑
                 small © 2026 Yusuf A.
 
         script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js')
