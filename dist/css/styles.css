@@ -11615,15 +11615,31 @@ h1, .h1, h2, .h2, h3, .h3 {
   }
 }
 @media (max-width: 1199.98px) {
+  .site-nav .container {
+    position: relative;
+  }
   .navbar-toggler {
     margin-left: auto;
   }
   .site-nav .navbar-collapse {
-    padding-top: 0.75rem;
+    position: absolute;
+    top: calc(100% + 0.65rem);
+    right: 0.75rem;
+    width: min(16rem, 100vw - 1.5rem);
+    max-height: calc(100vh - var(--nav-height) - 1rem);
+    padding: 0.5rem;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    box-shadow: 0 12px 30px rgba(23, 36, 59, 0.15);
+  }
+  .site-nav .navbar-collapse.show {
+    overflow-y: auto;
   }
   .site-nav .nav-hire {
-    display: inline-block;
+    display: block;
     margin-top: 0.35rem;
+    text-align: center;
   }
   .hero-layout {
     gap: 2.5rem;
