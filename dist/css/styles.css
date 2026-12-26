@@ -11100,11 +11100,10 @@ h1, .h1, h2, .h2, h3, .h3 {
 .hero-feature img {
   display: block;
   width: 100%;
-  aspect-ratio: 16/10;
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: top;
-     object-position: top;
+  aspect-ratio: 16/9;
+  -o-object-fit: contain;
+     object-fit: contain;
+  background: #f0f4f6;
   border-radius: 0.45rem;
 }
 
@@ -11250,6 +11249,12 @@ h1, .h1, h2, .h2, h3, .h3 {
   -o-object-fit: contain;
      object-fit: contain;
   background: #10131a;
+}
+
+.project-art-circle .project-screenshot {
+  -o-object-fit: contain;
+     object-fit: contain;
+  background: #f0f4f6;
 }
 
 .project-art-note {
